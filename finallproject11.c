@@ -367,7 +367,7 @@ int main(void)
                         continue;
                     }
 
-                    /* Do not allow the sale of expired medicine. */
+                
                     if (expiryYear[found] < currentYear ||
                         (expiryYear[found] == currentYear &&
                          expiryMonth[found] < currentMonth))
